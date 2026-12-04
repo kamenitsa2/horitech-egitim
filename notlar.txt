@@ -1,0 +1,16 @@
+Hafta 1 — Derste öğrendiğim 5 temel Git komutu
+
+1. git status
+   Çalışma dizininde hangi dosyaların değiştiğini ve hangilerinin commit'e hazır olduğunu gösterir.
+
+2. git add <dosya>
+   Seçilen değişiklikleri staging alanına alır. Commit yalnızca bu alandaki dosyaları kaydeder.
+
+3. git commit -m "mesaj"
+   Staging alanındaki değişiklikleri kısa bir açıklamayla yerel repoya kalıcı olarak yazar.
+
+4. git branch <dal-adı>
+   Yeni bir çalışma dalı açar. Böylece main bozulmadan ayrı bir deneme yapılabilir.
+
+5. git push
+   Yerel commit'leri GitHub'daki uzak repoya gönderir. Dal ilk kez gönderilirken -u ile bağlanır.
